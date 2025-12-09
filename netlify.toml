@@ -1,3 +1,10 @@
 [build]
   command = "npm run build"
   publish = ".next"
+
+# Serve the minimal landing page at root
+[[redirects]]
+  from = "/"
+  to = "/landing/index.html"
+  status = 200
+  force = true

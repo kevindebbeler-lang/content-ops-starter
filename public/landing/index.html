@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="listgut.de – KI-gestützte eCommerce-Listing-Pipeline für perfekte Produkttexte, Bilder und Attribute.">
+    <title>listgut – KI-Pipeline für perfekte eCommerce-Listings</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <p class="hero-label">Automatisierte eCommerce-Listings</p>
+            <h1>Perfekte Produktdaten.<br>Automatisch generiert.</h1>
+            <p class="hero-subline">Eine KI-Pipeline, die Texte, Bilder und Attribute für Ihre eCommerce-Listings erstellt – konsistent, skalierbar, effizient.</p>
+            <a href="#kontakt" class="cta-button">Jetzt Anfragen</a>
+        </div>
+    </header>
+
+    <!-- Service Section -->
+    <section class="service">
+        <div class="container">
+            <h2>Was wir tun</h2>
+            <p>Wir bieten Unternehmen eine vollautomatisierte KI-Pipeline, die aus Rohdaten verkaufsstarke eCommerce-Listings generiert. Von Produkttexten über optimierte Bilder bis hin zu strukturierten Attributen – alles aus einem System, skalierbar für tausende Produkte.</p>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2>Ihre Vorteile</h2>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <h3>Effizienz</h3>
+                    <p>Reduzieren Sie den manuellen Aufwand für die Erstellung von Produktdaten um bis zu 90%.</p>
+                </div>
+                <div class="benefit">
+                    <h3>Qualität</h3>
+                    <p>KI-optimierte Texte, die verkaufen – präzise, ansprechend und SEO-relevant.</p>
+                </div>
+                <div class="benefit">
+                    <h3>Konsistenz</h3>
+                    <p>Einheitliche Tonalität und Struktur über alle Produkte und Kanäle hinweg.</p>
+                </div>
+                <div class="benefit">
+                    <h3>Automatisierung</h3>
+                    <p>Von der Datenquelle zum fertigen Listing – vollständig automatisiert und skalierbar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <h2>So funktioniert es</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <span class="step-number">01</span>
+                    <h3>Daten liefern</h3>
+                    <p>Sie übermitteln Ihre Produktrohdaten – als CSV, API oder direkt aus Ihrem PIM-System.</p>
+                </div>
+                <div class="step">
+                    <span class="step-number">02</span>
+                    <h3>KI verarbeitet</h3>
+                    <p>Unsere Pipeline analysiert, optimiert und generiert Texte, Bilder und Attribute automatisch.</p>
+                </div>
+                <div class="step">
+                    <span class="step-number">03</span>
+                    <h3>Listings erhalten</h3>
+                    <p>Sie erhalten fertige, verkaufsoptimierte Listings – bereit für jeden Marktplatz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <h2>Kontakt aufnehmen</h2>
+            <p class="contact-intro">Erfahren Sie, wie listgut Ihre Produktdaten-Prozesse transformieren kann.</p>
+
+            <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form">
+                <input type="hidden" name="form-name" value="contact">
+                <p class="hidden">
+                    <label>Nicht ausfüllen: <input name="bot-field"></label>
+                </p>
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Ihr Name">
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Unternehmen</label>
+                    <input type="text" id="company" name="company" placeholder="Ihr Unternehmen">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-Mail</label>
+                    <input type="email" id="email" name="email" required placeholder="ihre@email.de">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Nachricht</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Wie können wir Ihnen helfen?"></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Absenden</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 listgut.de</p>
+        </div>
+    </footer>
+</body>
+</html>
